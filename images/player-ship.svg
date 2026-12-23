@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="160" viewBox="0 0 120 160">
+ <defs>
+  <linearGradient id="hull" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff5a0"/><stop offset=".42" stop-color="#a8b84f"/><stop offset="1" stop-color="#596b2a"/></linearGradient>
+  <linearGradient id="wing" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d6db75"/><stop offset="1" stop-color="#707d35"/></linearGradient>
+  <linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#e7ffff"/><stop offset=".35" stop-color="#69f4ff"/><stop offset="1" stop-color="#087ca9"/></linearGradient>
+  <filter id="glow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ </defs>
+ <g stroke-linejoin="round" stroke-linecap="round">
+  <!-- red tail fins echo the reference aircraft -->
+  <path d="M42 118 15 143 35 126 49 112M78 118l27 25-20-17-14-14" fill="#ef3e39" stroke="#ff9b6a" stroke-width="2"/>
+  <path d="m49 101-37 35 19 4 32-23M71 101l37 35-19 4-32-23" fill="url(#wing)" stroke="#ebf38a" stroke-width="2"/>
+  <path d="m44 83-31 24 13 4 23-13M76 83l31 24-13 4-23-13" fill="#87963e" stroke="#dbe77b" stroke-width="2"/>
+  <path d="M49 118 48 147 60 158 72 147 71 118" fill="#d7dd73" stroke="#f4f7a0" stroke-width="2"/>
+  <path d="M52 137 60 158 68 137" fill="#ff9b37" stroke="#fff2a4" stroke-width="2" filter="url(#glow)"/>
+  <path d="M60 8c-8 13-15 29-19 47L27 94l10 14 8 17 15 10 15-10 8-17 10-14-14-39C75 37 68 21 60 8Z" fill="url(#hull)" stroke="#f4f5a0" stroke-width="2.5"/>
+  <path d="m44 54-25 31 22-12M76 54l25 31-22-12" fill="#b5c45b" stroke="#e6ed84" stroke-width="2"/>
+  <path d="M60 18 53 76l7 22 7-22Z" fill="#f2f2aa" opacity=".6"/>
+  <path d="M60 39c-12 0-21 7-21 17s9 17 21 17 21-7 21-17-9-17-21-17Z" fill="url(#glass)" stroke="#d4ffff" stroke-width="3"/>
+  <path d="M47 52c3-6 8-9 14-9" fill="none" stroke="#fff" stroke-width="3" opacity=".8"/>
+  <path d="M31 94 43 99M89 94 77 99M51 112h18" fill="none" stroke="#394824" stroke-width="3" opacity=".65"/>
+  <path d="m20 132 13 8M100 132l-13 8" fill="none" stroke="#f65145" stroke-width="3"/>
+ </g>
+</svg>
